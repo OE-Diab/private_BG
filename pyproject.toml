@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+[build-system]
+requires = ["setuptools>=75,<81", "wheel>=0.44,<1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "health-twin-privacy-fl"
+version = "0.3.0"
+description = "Synthetic personalized federated glucose twin and user-level privacy audit demonstration"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["numpy>=2.0,<3"]
+
+[project.optional-dependencies]
+dmss = ["jax[cpu]>=0.5,<1", "pandas>=2.2,<4", "matplotlib>=3.9,<4"]
+
+[project.scripts]
+health-twin-dmss = "health_twin_privacy.dmss_cli:main"
+health-twin-check-cnn = "health_twin_privacy.check_cnn:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

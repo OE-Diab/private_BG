@@ -1,0 +1,96 @@
+{
+  "schema": "cnn-model-release-v1",
+  "rounds": 4,
+  "clip": 0.015,
+  "sigma": 2.0,
+  "delta": 1e-05,
+  "roster": [
+    "fixture-01",
+    "fixture-02",
+    "fixture-03",
+    "fixture-04",
+    "fixture-05",
+    "fixture-06",
+    "fixture-07",
+    "fixture-08",
+    "fixture-09",
+    "fixture-10"
+  ],
+  "noise_source": "system",
+  "adjacency": "replace one fixed client complete dataset",
+  "release": "noisy global encoder checkpoints only",
+  "weighting": "uniform",
+  "sensitivity": 0.003,
+  "noise_std": 0.006,
+  "epsilon_by_round": [
+    {
+      "round": 1,
+      "epsilon": 2.5242629560940406
+    },
+    {
+      "round": 2,
+      "epsilon": 3.643070212207556
+    },
+    {
+      "round": 3,
+      "epsilon": 4.530645340672775
+    },
+    {
+      "round": 4,
+      "epsilon": 5.298525912188081
+    }
+  ],
+  "clients": [
+    {
+      "id": "fixture-01",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-02",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-03",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-04",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-05",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-06",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-07",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-08",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-09",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    },
+    {
+      "id": "fixture-10",
+      "epsilon": 5.298525912188081,
+      "delta": 1e-05
+    }
+  ],
+  "status": "conditional ideal-Gaussian accounting; not attestation"
+}

@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: MIT
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+results/
+build/
+dist/
+.DS_Store
+# External simulator exports and potentially sensitive checkpoints
+
+*.npz
+data/
+
+# Only independent fixture artifacts may be committed under examples/.
